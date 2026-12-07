@@ -1,4 +1,4 @@
-module github.com/jamesfpate/benchwarmer
+module github.com/jamespatedev/benchwarmer
 
 go 1.27.4
 

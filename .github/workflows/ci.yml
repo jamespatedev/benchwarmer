@@ -1,6 +1,6 @@
 name: CI
 
-# Tests and a secret scan on every push; the image (ghcr.io/jamesfpate/benchwarmer) on main and on version tags.
+# Tests and a secret scan on every push; the image (ghcr.io/jamespatedev/benchwarmer) on main and on version tags.
 on:
   push:
     branches: [main]
@@ -41,7 +41,7 @@ jobs:
       - id: meta
         uses: docker/metadata-action@v5
         with:
-          images: ghcr.io/jamesfpate/benchwarmer
+          images: ghcr.io/jamespatedev/benchwarmer
           tags: |
             type=semver,pattern={{version}}
             type=semver,pattern={{major}}.{{minor}}

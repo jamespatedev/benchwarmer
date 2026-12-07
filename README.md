@@ -34,7 +34,7 @@ docker run -d --name benchwarmer --restart unless-stopped \
   -v /var/run/docker.sock:/var/run/docker.sock \
   -v /srv/benchwarmer/work:/srv/benchwarmer/work \
   -v "$PWD/benchwarmer.yaml:/etc/benchwarmer/benchwarmer.yaml:ro" \
-  ghcr.io/jamesfpate/benchwarmer:main
+  ghcr.io/jamespatedev/benchwarmer:main
 ```
 
 Start from [config.example.yaml](config.example.yaml). Mount `work_dir` at the same path it has on the host: runners'
