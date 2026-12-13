@@ -1,5 +1,5 @@
 # benchwarmer: the binary plus the docker CLI, which drives the host's Docker through its mounted socket.
-FROM golang:1.27.4 AS build
+FROM golang:1.27.5@sha256:69a66737734b5ce5a8fd0d5f4a6f2cfa052d4c5771d9617947b0603680551deb AS build
 WORKDIR /src
 COPY go.mod go.sum ./
 RUN go mod download
