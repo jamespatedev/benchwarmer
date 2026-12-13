@@ -7,7 +7,7 @@ COPY *.go ./
 ARG VERSION=dev
 RUN CGO_ENABLED=0 go build -trimpath -ldflags "-s -w -X main.version=${VERSION}" -o /benchwarmer .
 
-FROM docker:29.10.1-cli
+FROM docker:29.10.1-cli@sha256:960ff7847fdf81be967b26b92fb38d89a2c887452d9c4e235e82b39737183967
 COPY --from=build /benchwarmer /usr/local/bin/benchwarmer
 ENTRYPOINT ["benchwarmer"]
 CMD ["-config", "/etc/benchwarmer/benchwarmer.yaml"]
