@@ -29,7 +29,7 @@ volumes:
 env: {}
 
 # Defaults:
-# image: ghcr.io/actions/actions-runner:2.338.2
+# image: ghcr.io/actions/actions-runner:2.339.1
 # poll_interval: 15s
 # start_timeout: 3m
 listen: ":8080" # GET /healthz
