@@ -56,7 +56,7 @@ func (d *Duration) UnmarshalYAML(n *yaml.Node) error {
 	return nil
 }
 
-const defaultImage = "ghcr.io/actions/actions-runner:2.338.2"
+const defaultImage = "ghcr.io/actions/actions-runner:2.339.1"
 
 func loadConfig(path string) (*Config, error) {
 	b, err := os.ReadFile(path)
